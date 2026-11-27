@@ -1,4 +1,4 @@
-# toolcall-click
+# Toolsmith
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-toolcall-click is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://toolcall.click/
+Toolsmith provides a suite of keyless, pay‑per‑call APIs designed for AI agents. Users can invoke tools such as gas price lookup, FX rates, domain trust checks, email validation, news search, YouTube transcript extraction, web search, brand visibility snapshots, web page screenshots, markdown rendering, chemical safety data, HS code classification, product barcode intelligence, electronic component lookup, job postings, local business search, package supply‑chain safety checks, SEC financial data, and public holiday information. All endpoints are accessed via simple GET requests and return JSON, with payment required only when a call returns a 402 indicating the cost in USDC on Base.
+
+**Areas:** AI · Payments · Tools · API · Pay-per-call
+
+## Toolsmith on APIs.io
+
+Everything profiled for Toolsmith is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/toolcall-click/](https://apis.io/providers/toolcall-click/)** — or go straight to one of the APIs or properties below.
+
+### APIs (20)
+
+- [Toolsmith Barcode API](https://apis.io/apis/toolcall-click/toolcall-click-barcode-api/) — The barcode API from Toolsmith — 1 operation(s) for barcode.
+- [Toolsmith brand monitoring API](https://apis.io/apis/toolcall-click/toolcall-click-brand-monitoring-api/) — The brand monitoring API from Toolsmith — 1 operation(s) for brand monitoring.
+- [Toolsmith chemical compatibility API](https://apis.io/apis/toolcall-click/toolcall-click-chemical-compatibility-api/) — The chemical compatibility API from Toolsmith — 1 operation(s) for chemical compatibility.
+- [Toolsmith chemical safety API](https://apis.io/apis/toolcall-click/toolcall-click-chemical-safety-api/) — The chemical safety API from Toolsmith — 1 operation(s) for chemical safety.
+- [Toolsmith dependency security API](https://apis.io/apis/toolcall-click/toolcall-click-dependency-security-api/) — The dependency security API from Toolsmith — 1 operation(s) for dependency security.
+- [Toolsmith Domain API](https://apis.io/apis/toolcall-click/toolcall-click-domain-api/) — The domain API from Toolsmith — 1 operation(s) for domain.
+- [Toolsmith electronic components API](https://apis.io/apis/toolcall-click/toolcall-click-electronic-components-api/) — The electronic components API from Toolsmith — 1 operation(s) for electronic components.
+- [Toolsmith email validation API](https://apis.io/apis/toolcall-click/toolcall-click-email-validation-api/) — The email validation API from Toolsmith — 1 operation(s) for email validation.
+- [Toolsmith Forex API](https://apis.io/apis/toolcall-click/toolcall-click-forex-api/) — The forex API from Toolsmith — 1 operation(s) for forex.
+- [Toolsmith gas price API](https://apis.io/apis/toolcall-click/toolcall-click-gas-price-api/) — The gas price API from Toolsmith — 1 operation(s) for gas price.
+- [Toolsmith hs code API](https://apis.io/apis/toolcall-click/toolcall-click-hs-code-api/) — The hs code API from Toolsmith — 1 operation(s) for hs code.
+- [Toolsmith Jobs API](https://apis.io/apis/toolcall-click/toolcall-click-jobs-api/) — The jobs API from Toolsmith — 1 operation(s) for jobs.
+- [Toolsmith local business API](https://apis.io/apis/toolcall-click/toolcall-click-local-business-api/) — The local business API from Toolsmith — 1 operation(s) for local business.
+- [Toolsmith News API](https://apis.io/apis/toolcall-click/toolcall-click-news-api/) — The news API from Toolsmith — 1 operation(s) for news.
+- [Toolsmith public holidays API](https://apis.io/apis/toolcall-click/toolcall-click-public-holidays-api/) — The public holidays API from Toolsmith — 1 operation(s) for public holidays.
+- [Toolsmith Screenshot API](https://apis.io/apis/toolcall-click/toolcall-click-screenshot-api/) — The screenshot API from Toolsmith — 1 operation(s) for screenshot.
+- [Toolsmith Sec API](https://apis.io/apis/toolcall-click/toolcall-click-sec-api/) — The sec API from Toolsmith — 1 operation(s) for sec.
+- [Toolsmith web scraping API](https://apis.io/apis/toolcall-click/toolcall-click-web-scraping-api/) — The web scraping API from Toolsmith — 1 operation(s) for web scraping.
+- [Toolsmith web search API](https://apis.io/apis/toolcall-click/toolcall-click-web-search-api/) — The web search API from Toolsmith — 1 operation(s) for web search.
+- [Toolsmith YouTube API](https://apis.io/apis/toolcall-click/toolcall-click-youtube-api/) — The youtube API from Toolsmith — 1 operation(s) for youtube.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Toolsmith Agentic Access](https://apis.io/agentic-access/toolcall-click/toolcall-click-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Toolsmith API Rules](https://apis.io/rules/toolcall-click/toolcall-click-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Toolsmith Domain Security](https://apis.io/security/toolcall-click/toolcall-click-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://toolcall.click/)
+
+## API Evangelist rating
+
+**Kin Score 25.8** — emerging · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 46.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 28.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 9.2** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/toolcall-click/](https://apis.io/providers/toolcall-click/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Toolsmith: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/toolcall-click/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
